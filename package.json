@@ -1,0 +1,9 @@
+{
+  "name": "nailong-5s-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "五秒挑战 · VS 奶龙 — 简洁卡通五秒计时小游戏",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
